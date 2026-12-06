@@ -147,9 +147,7 @@ The repository also contains visualization files for model performance and optim
 - Enhance the user interface and prediction history dashboard.
 - Add monitoring and periodic model evaluation.
 
-## Author
 
-**Srinidhi Reddy**
 
 GitHub: [Nidhi-Reddy](https://github.com/Nidhi-Reddy)
 
